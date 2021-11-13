@@ -5,3 +5,5 @@
 [item c](https://we.tl/t-oSOekpnCCT)
 
 [item d](https://we.tl/t-4CQt0cYPYZ)
+
+[item g](https://we.tl/t-j8lsIIRXiR)
